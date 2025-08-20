@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>{{ title }}</title>
+    <link rel="stylesheet" href="{{ url_for('static', path='style.css') }}">
+</head>
+<body>
+<h1>Привет!</h1>
+<p>Это лендинг, который рендерится через FastAPI</p>
+<div class="link">
+    <a href="/docs">Открыть документацию Swagger</a>
+</div>
+<div class="stack">
+    <p>Используемый стек:</p>
+    <p>Python 3.11</p>
+    <p>FastAPI 0.116.1</p>
+    <p>Pytest 8.4.1</p>
+    <p>SQLAlchemy 2.0.43</p>
+    <p>Подробнее о всех библиотеках и фреймворках в папке проекта, в файле "requirements.txt"</p>
+</div>
+</body>
+</html>
