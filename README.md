@@ -5,14 +5,14 @@
 
 ### Технические требования:
 - Backend фреймворк:
-  1. FastAPI
-  2. Flask
-  3. Django
+1. FastAPI
+2. Flask
+3. Django
 
 - Тестовый фреймворк:
-  1. Gauge
-  2. pytest
-  3. unittest
+1. Gauge
+2. pytest
+3. unittest
 
 - Соблюдение стандартов оформления кода (PEP8 и общие принципы чистого кода)
 
